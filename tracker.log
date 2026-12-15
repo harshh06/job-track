@@ -11506,3 +11506,26 @@
 2026-12-15 04:21:12,595 [INFO] State saved.
 2026-12-15 04:21:12,596 [INFO] === Run complete ===
 
+2026-12-15 11:11:59,397 [INFO] === Job tracker run started ===
+2026-12-15 11:11:59,399 [INFO] Fetching SimplifyJobs...
+2026-12-15 11:11:59,983 [INFO] SimplifyJobs: found 921 open URLs total.
+2026-12-15 11:11:59,983 [INFO] SimplifyJobs: 0 new URL(s) since last run.
+2026-12-15 11:11:59,983 [INFO] Fetching speedyapply...
+2026-12-15 11:12:00,069 [INFO] speedyapply: found 0 open URLs total.
+2026-12-15 11:12:00,069 [INFO] speedyapply: 0 new URL(s) since last run.
+2026-12-15 11:12:00,070 [INFO] Fetching zapplyjobs...
+2026-12-15 11:12:00,169 [INFO] zapplyjobs: found 103 open URLs total.
+2026-12-15 11:12:00,170 [INFO] zapplyjobs: 7 new URL(s) since last run.
+2026-12-15 11:12:00,170 [INFO] Fetching ambicuity...
+2026-12-15 11:12:00,284 [INFO] ambicuity: found 34 open URLs total.
+2026-12-15 11:12:00,284 [INFO] ambicuity: 0 new URL(s) since last run.
+2026-12-15 11:12:00,284 [INFO] Classifying 7 unscraped jobs...
+2026-12-15 11:12:14,867 [INFO] Classification complete: 7 jobs classified.
+2026-12-15 11:12:14,867 [INFO]   US-based: 921 | Non-US: 137
+2026-12-15 11:12:14,867 [INFO]   New Grad 2027: 183 | Likely New Grad: 729
+2026-12-15 11:12:14,867 [INFO]   High experience (>5yr): 5
+2026-12-15 11:12:14,867 [INFO] Email notification skipped: EMAIL_FROM, EMAIL_TO, or EMAIL_PASS not set.
+2026-12-15 11:12:15,108 [INFO] ntfy notification sent.
+2026-12-15 11:12:15,114 [INFO] State saved.
+2026-12-15 11:12:15,114 [INFO] === Run complete ===
+
